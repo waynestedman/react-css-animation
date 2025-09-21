@@ -35,5 +35,60 @@
     top: -10px;
     left: -10px;
     text-align: center;
+
+    animation: spinny 2s linear infinite;
   }
 }
+
+@keyframes spinny {
+  0% {
+    transform: rotate(0deg);
+    top: var(--pos-0-top, -10px);
+    left: var(--pos-0-left, -10px);
+  }
+  25% {
+    transform: rotate(87.5deg);
+    top: var(--pos-25-top, -10px);
+    left: var(--pos-25-left, -10px);
+  }
+  50% {
+    transform: rotate(175deg);
+    top: var(--pos-50-top, -10px);
+    left: var(--pos-50-left, -10px);
+  }
+  75% {
+    transform: rotate(262.5deg);
+    top: var(--pos-75-top, -10px);
+    left: var(--pos-75-left, -10px);
+  }
+  100% {
+    transform: rotate(350deg);
+    top: var(--pos-0-top, -10px);
+    left: var(--pos-0-left, -10px);
+  }
+}
+
+/* @keyframes spinny {
+  0% {
+    transform: rotate(0deg);
+    top: -20px;
+    left: -20px;
+  }
+  25% {
+    top: -20px;
+    left: 20px;
+  }
+  50% {
+    top: 20px;
+    left: 20px;
+  }
+  75% {
+    top: 20px;
+    left: -20px;
+  }
+  100% {
+    transform: rotate(350deg);
+    top: -20px;
+    left: -20px;
+  }
+} */
